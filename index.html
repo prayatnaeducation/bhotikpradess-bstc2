@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>प्रयत्न क्लासेज, त्रिवेणी | BSTC राजस्थान के भौतिक प्रदेश PYQ क्विज़</title>
+  <!-- Google Font: Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0B1F3A',
+              800: '#132C4E',
+              700: '#1D3E6B',
+            },
+            gold: {
+              400: '#F7C948',
+              500: '#F5B82E',
+              600: '#D99B16',
+            },
+            brandOrange: {
+              500: '#F26522',
+              600: '#D95314',
+            },
+            softBg: '#F4F7FB',
+          },
+          fontFamily: {
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      background-color: #E2E8F0;
+      color: #0B1F3A;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    /* Mobile App Shell */
+    .app-shell {
+      max-width: 480px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background-color: #F4F7FB;
+      box-shadow: 0 10px 35px rgba(11, 31, 58, 0.18);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    @media (max-width: 480px) {
+      body {
+        background-color: #F4F7FB;
+      }
+      .app-shell {
+        box-shadow: none;
+      }
+    }
+    /* Subtle Animations */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.28s ease-out forwards;
+    }
+    @keyframes sheetUp {
+      from {
+        transform: translateY(100%);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+    .animate-sheet-up {
+      animation: sheetUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    /* Custom Toggle Switch */
+    .toggle-checkbox:checked {
+      right: 0;
+      border-color: #F26522;
+    }
+    .toggle-checkbox:checked + .toggle-label {
+      background-color: #F26522;
+    }
+    /* Circular Progress Ring */
+    .progress-ring__circle {
+      transition: stroke-dashoffset 0.8s ease-out;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+    /* Hide scrollbar for palette grid */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-hindi antialiased">
+  <div id="app" class="app-shell">
+    <!-- ==================== 1. WELCOME SCREEN ==================== -->
+    <section id="screen-welcome" class="flex-1 flex flex-col">
+      <!-- Branded Navy & Gold Header Banner -->
+      <header class="bg-gradient-to-br from-navy-900 via-navy-800 to-navy-900 text-white px-4 pt-5 pb-6 rounded-b-3xl shadow-lg relative overflow-hidden">
+        <!-- Decorative Circles -->
+        <div class="absolute -top-10 -right-10 w-36 h-36 rounded-full bg-gold-500/10 pointer-events-none"></div>
+        <div class="absolute -bottom-12 -left-10 w-32 h-32 rounded-full bg-brandOrange-500/10 pointer-events-none"></div>
+
+        <!-- Top Slogan Pill -->
+        <div class="flex items-center justify-center mb-2">
+          <span class="inline-block px-3 py-0.5 rounded-full bg-gold-500/20 border border-gold-500/40 text-gold-400 text-xs font-semibold tracking-wide">
+            प्रयत्नेन परिवर्तनम्। • प्रयत्न हमारा, सफलता आपकी
+          </span>
+        </div>
+
+        <!-- Institute Name -->
+        <div class="text-center">
+          <h1 class="text-2xl font-extrabold tracking-tight text-white leading-tight">
+            प्रयत्न क्लासेज, त्रिवेणी
+          </h1>
+          <p class="text-[11px] font-bold tracking-[0.18em] text-gold-400 uppercase mt-0.5">
+            PRAYATNA CLASSES, TRIVENI
+          </p>
+        </div>
+
+        <!-- Address & Contact Badge -->
+        <div class="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs">
+          <span class="inline-flex items-center gap-1 bg-white/10 px-2.5 py-1 rounded-full text-slate-200">
+            <svg class="w-3.5 h-3.5 text-gold-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            त्रिवेणी चौराहा, मांडलगढ़ (भीलवाड़ा)
+          </span>
+          <a href="tel:9588818840" class="inline-flex items-center gap-1 bg-gold-500 text-navy-900 font-bold px-3 py-1 rounded-full shadow-sm active:scale-95 transition">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+            9588818840
+          </a>
+        </div>
+
+        <!-- Exam & Topic Card -->
+        <div class="mt-4 bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-3 text-center">
+          <div class="inline-block bg-brandOrange-500 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1">
+            BSTC / Pre D.El.Ed परीक्षा
+          </div>
+          <h2 class="text-base font-bold text-white leading-snug">
+            राजस्थान के भौतिक प्रदेश
+          </h2>
+          <p class="text-xs text-gold-400 font-medium mt-0.5">
+            विगत वर्षीय प्रश्न: 2012-2026 • 30 अति-महत्वपूर्ण PYQ
+          </p>
+          <p class="text-[11px] text-slate-300 mt-0.5">
+            (अद्यतन 41 जिले एवं 7 संभाग के अनुसार)
+          </p>
+        </div>
+      </header>
+
+      <!-- Main Setup Form -->
+      <main class="flex-1 px-4 py-4 space-y-4">
+        <!-- Student Name Input -->
+        <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-slate-200/80">
+          <label for="student-name" class="block text-xs font-bold text-navy-800 mb-1.5">
+            विद्यार्थी का नाम (वैकल्पिक - रिजल्ट कार्ड के लिए)
+          </label>
+          <input
+            type="text"
+            id="student-name"
+            placeholder="अपना नाम लिखें..."
+            maxlength="40"
+            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-softBg text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-brandOrange-500 focus:border-brandOrange-500 transition"
+          />
+        </div>
+
+        <!-- Section Filter -->
+        <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-slate-200/80">
+          <p class="text-xs font-bold text-navy-800 mb-2">अध्याय / भाग चुनें:</p>
+          <div class="grid grid-cols-1 gap-2" id="section-options">
+            <label class="flex items-center gap-3 p-2.5 rounded-xl border-2 border-brandOrange-500 bg-orange-50/60 cursor-pointer transition">
+              <input type="radio" name="quiz-section" value="all" checked class="w-4 h-4 accent-brandOrange-500" />
+              <div class="flex-1">
+                <span class="block text-sm font-bold text-navy-900">सभी 30 प्रश्न (सम्पूर्ण टेस्ट)</span>
+                <span class="block text-[11px] text-slate-600">भाग 1, 2 और 3 के सभी PYQ</span>
+              </div>
+              <span class="text-xs font-bold bg-navy-900 text-gold-400 px-2 py-0.5 rounded-lg">30</span>
+            </label>
+
+            <label class="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="radio" name="quiz-section" value="part1" class="w-4 h-4 accent-brandOrange-500" />
+              <div class="flex-1">
+                <span class="block text-sm font-semibold text-navy-900">भाग 1: भौतिक विभाजन एवं मरुस्थल</span>
+                <span class="block text-[11px] text-slate-500">प्रश्न 1 से 11</span>
+              </div>
+              <span class="text-xs font-bold bg-slate-100 text-navy-800 px-2 py-0.5 rounded-lg">11</span>
+            </label>
+
+            <label class="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="radio" name="quiz-section" value="part2" class="w-4 h-4 accent-brandOrange-500" />
+              <div class="flex-1">
+                <span class="block text-sm font-semibold text-navy-900">भाग 2: अरावली, चोटियाँ, पठार व दर्रे</span>
+                <span class="block text-[11px] text-slate-500">प्रश्न 12 से 22</span>
+              </div>
+              <span class="text-xs font-bold bg-slate-100 text-navy-800 px-2 py-0.5 rounded-lg">11</span>
+            </label>
+
+            <label class="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <input type="radio" name="quiz-section" value="part3" class="w-4 h-4 accent-brandOrange-500" />
+              <div class="flex-1">
+                <span class="block text-sm font-semibold text-navy-900">भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार</span>
+                <span class="block text-[11px] text-slate-500">प्रश्न 23 से 30</span>
+              </div>
+              <span class="text-xs font-bold bg-slate-100 text-navy-800 px-2 py-0.5 rounded-lg">8</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Mode Selection -->
+        <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-slate-200/80">
+          <p class="text-xs font-bold text-navy-800 mb-2">क्विज़ मोड चुनें:</p>
+          <div class="grid grid-cols-2 gap-2.5" id="mode-options">
+            <label class="flex flex-col p-3 rounded-xl border-2 border-brandOrange-500 bg-orange-50/60 cursor-pointer transition">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-sm font-bold text-navy-900">अभ्यास मोड</span>
+                <input type="radio" name="quiz-mode" value="practice" checked class="w-4 h-4 accent-brandOrange-500" />
+              </div>
+              <span class="text-[11px] text-slate-600 leading-snug">तुरंत सही उत्तर और विस्तृत व्याख्या देखें</span>
+            </label>
+
+            <label class="flex flex-col p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-sm font-bold text-navy-900">परीक्षा मोड</span>
+                <input type="radio" name="quiz-mode" value="exam" class="w-4 h-4 accent-brandOrange-500" />
+              </div>
+              <span class="text-[11px] text-slate-600 leading-snug">टाइमर (1 मिनट/प्र.) व अंत में स्कोरकार्ड</span>
+            </label>
+          </div>
+
+          <!-- Shuffle Toggle -->
+          <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <span class="block text-xs font-bold text-navy-900">विकल्प शफल करें (Shuffle Options)</span>
+              <span class="block text-[11px] text-slate-500">विकल्पों का क्रम बदलें (लेबल अ, ब, स, द रहेंगे)</span>
+            </div>
+            <label class="relative inline-flex items-center cursor-pointer">
+              <input type="checkbox" id="shuffle-toggle" checked class="sr-only peer" />
+              <div class="w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-brandOrange-500"></div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Start Button -->
+        <button
+          id="btn-start-quiz"
+          class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-brandOrange-500 to-brandOrange-600 text-white font-extrabold text-base shadow-lg shadow-brandOrange-500/30 active:scale-[0.98] transition flex items-center justify-center gap-2"
+        >
+          <span>क्विज़ शुरू करें</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </button>
+      </main>
+
+      <!-- Subtle Watermark Footer -->
+      <footer class="py-3 px-4 text-center text-[11px] text-slate-500 border-t border-slate-200/70 bg-white/60">
+        © प्रयत्न क्लासेज, त्रिवेणी • संपर्क: <a href="tel:9588818840" class="font-bold text-navy-800 underline">9588818840</a>
+      </footer>
+    </section>
+
+    <!-- ==================== 2. QUIZ SCREEN ==================== -->
+    <section id="screen-quiz" class="hidden flex-1 flex flex-col min-h-screen">
+      <!-- Sticky Compact Coaching Header -->
+      <header class="sticky top-0 z-30 bg-navy-900 text-white px-3.5 pt-3 pb-2.5 shadow-md">
+        <div class="flex items-center justify-between gap-2">
+          <!-- Home / Exit Button & Brand -->
+          <div class="flex items-center gap-2 min-w-0">
+            <button id="btn-exit-quiz" title="होम स्क्रीन" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 active:scale-95 transition">
+              <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <div class="truncate">
+              <div class="text-xs font-extrabold text-white leading-tight truncate">प्रयत्न क्लासेज, त्रिवेणी</div>
+              <div id="quiz-mode-badge" class="text-[10px] text-gold-400 font-semibold">अभ्यास मोड</div>
+            </div>
+          </div>
+
+          <!-- Right Controls: Timer, Mute, Palette -->
+          <div class="flex items-center gap-1.5 shrink-0">
+            <!-- Timer Pill -->
+            <div id="timer-pill" class="flex items-center gap-1 bg-navy-800 border border-white/15 px-2.5 py-1 rounded-full text-xs font-bold text-gold-400">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span id="timer-display">00:00</span>
+            </div>
+
+            <!-- Sound Mute Toggle -->
+            <button id="btn-mute-toggle" title="ध्वनि चालू/बंद" class="p-1.5 rounded-full bg-white/10 hover:bg-white/20 active:scale-95 transition">
+              <svg id="icon-sound-on" class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+              <svg id="icon-sound-off" class="hidden w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/><path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"/></svg>
+            </button>
+
+            <!-- Palette Button -->
+            <button id="btn-open-palette" title="प्रश्न पैलेट" class="flex items-center gap-1 bg-gold-500 text-navy-900 font-bold text-xs px-2.5 py-1 rounded-full active:scale-95 transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+              <span id="q-counter">1 / 30</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live Progress Bar -->
+        <div class="mt-2.5 w-full h-1.5 bg-white/15 rounded-full overflow-hidden">
+          <div id="quiz-progress-bar" class="h-full bg-gradient-to-r from-gold-400 to-brandOrange-500 rounded-full transition-all duration-300" style="width: 3%;"></div>
+        </div>
+      </header>
+
+      <!-- Question Content Area -->
+      <main id="quiz-body" class="flex-1 px-4 py-4 pb-24 space-y-3.5 overflow-y-auto">
+        <!-- Part Badge & Exam Tags -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="q-part-badge" class="inline-block text-[11px] font-bold bg-navy-900 text-gold-400 px-2.5 py-0.5 rounded-full">
+            भाग 1
+          </span>
+          <div id="q-exam-tags" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Question Card -->
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200/90 animate-fade-up">
+          <div class="text-xs font-bold text-brandOrange-500 mb-1" id="q-number-label">प्रश्न 1</div>
+          <h3 id="q-text" class="text-[17px] font-bold text-navy-900 leading-relaxed"></h3>
+        </div>
+
+        <!-- Options List -->
+        <div id="options-container" class="space-y-2.5"></div>
+
+        <!-- Explanation Box (Practice Mode) -->
+        <div id="explanation-box" class="hidden rounded-2xl p-4 bg-amber-50 border border-gold-500/60 shadow-sm animate-fade-up">
+          <div class="flex items-center gap-1.5 text-navy-900 font-extrabold text-sm mb-1.5">
+            <svg class="w-4 h-4 text-brandOrange-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+            <span>व्याख्या (Explanation):</span>
+          </div>
+          <p id="explanation-text" class="text-sm text-navy-800 leading-relaxed font-medium"></p>
+        </div>
+      </main>
+
+      <!-- Bottom Sticky Navigation Bar -->
+      <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-3 z-30 flex items-center justify-between gap-3">
+        <button
+          id="btn-prev"
+          class="flex-1 py-3 px-4 rounded-xl border-2 border-navy-900/15 bg-slate-50 text-navy-900 font-bold text-sm active:scale-95 transition disabled:opacity-40 disabled:pointer-events-none flex items-center justify-center gap-1.5"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          <span>पिछला</span>
+        </button>
+
+        <button
+          id="btn-next"
+          class="flex-[1.4] py-3 px-4 rounded-xl bg-navy-900 text-white font-bold text-sm shadow-md active:scale-95 transition flex items-center justify-center gap-1.5"
+        >
+          <span id="btn-next-text">अगला</span>
+          <svg id="btn-next-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 3. RESULT SCREEN ==================== -->
+    <section id="screen-result" class="hidden flex-1 flex flex-col">
+      <!-- Branded Result Header -->
+      <header class="bg-gradient-to-br from-navy-900 via-navy-800 to-navy-900 text-white px-4 pt-5 pb-6 rounded-b-3xl shadow-lg text-center relative overflow-hidden">
+        <div class="text-[11px] font-bold text-gold-400 tracking-wider mb-1">
+          प्रयत्न क्लासेज, त्रिवेणी • परिणाम कार्ड
+        </div>
+        <h2 id="res-student-name" class="text-xl font-extrabold text-white">विद्यार्थी</h2>
+        <p id="res-topic-subtitle" class="text-xs text-slate-300 mt-0.5">राजस्थान के भौतिक प्रदेश (BSTC PYQ)</p>
+
+        <!-- Circular Score Progress Ring -->
+        <div class="mt-4 flex flex-col items-center justify-center">
+          <div class="relative w-32 h-32 flex items-center justify-center">
+            <svg class="w-32 h-32" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="10" />
+              <circle
+                id="score-ring-circle"
+                class="progress-ring__circle"
+                cx="60"
+                cy="60"
+                r="50"
+                fill="none"
+                stroke="#F5B82E"
+                stroke-width="10"
+                stroke-linecap="round"
+                stroke-dasharray="314.16"
+                stroke-dashoffset="314.16"
+              />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="res-percentage" class="text-2xl font-extrabold text-white">0%</span>
+              <span id="res-score-fraction" class="text-xs font-bold text-gold-400">0 / 30</span>
+            </div>
+          </div>
+
+          <!-- Encouraging Feedback -->
+          <div id="res-feedback" class="mt-3 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold-500/30 text-gold-400 text-xs font-bold">
+            बहुत बढ़िया प्रयास!
+          </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="mt-4 grid grid-cols-4 gap-2 text-center">
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="stat-correct" class="text-base font-extrabold text-emerald-400">0</div>
+            <div class="text-[10px] text-slate-200">सही</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="stat-wrong" class="text-base font-extrabold text-rose-400">0</div>
+            <div class="text-[10px] text-slate-200">गलत</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="stat-skipped" class="text-base font-extrabold text-amber-300">0</div>
+            <div class="text-[10px] text-slate-200">छोड़े गए</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="stat-time" class="text-base font-extrabold text-white">00:00</div>
+            <div class="text-[10px] text-slate-200">समय</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Action Buttons & Review Section -->
+      <main class="flex-1 px-4 py-4 space-y-4">
+        <!-- WhatsApp Share Button -->
+        <button
+          id="btn-whatsapp-share"
+          class="w-full py-3 px-4 rounded-2xl bg-[#25D366] hover:bg-[#1fb858] text-white font-extrabold text-sm shadow-md active:scale-[0.98] transition flex items-center justify-center gap-2"
+        >
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
+          <span>WhatsApp पर स्कोर शेयर करें</span>
+        </button>
+
+        <!-- Restart & Home Buttons -->
+        <div class="grid grid-cols-2 gap-2.5">
+          <button id="btn-restart" class="py-3 px-4 rounded-xl bg-brandOrange-500 text-white font-bold text-sm shadow active:scale-95 transition">
+            पुनः प्रयास करें
+          </button>
+          <button id="btn-go-home" class="py-3 px-4 rounded-xl bg-navy-900 text-white font-bold text-sm shadow active:scale-95 transition">
+            होम स्क्रीन
+          </button>
+        </div>
+
+        <!-- Review Section -->
+        <div class="pt-2">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-extrabold text-navy-900">उत्तर समीक्षा (Review)</h3>
+            <div class="inline-flex rounded-xl bg-slate-200 p-0.5 text-xs font-bold">
+              <button id="filter-all" class="px-3 py-1 rounded-lg bg-navy-900 text-white transition">सभी प्रश्न</button>
+              <button id="filter-wrong" class="px-3 py-1 rounded-lg text-navy-800 transition">केवल गलत</button>
+            </div>
+          </div>
+
+          <div id="review-list" class="space-y-3"></div>
+        </div>
+      </main>
+
+      <!-- Branded Coaching Footer -->
+      <footer class="bg-navy-900 text-white px-4 py-5 text-center space-y-1.5 mt-4">
+        <div class="text-xs font-bold text-gold-400">प्रयत्नेन परिवर्तनम्। • प्रयत्न हमारा, सफलता आपकी</div>
+        <div class="text-base font-extrabold">प्रयत्न क्लासेज, त्रिवेणी</div>
+        <div class="text-xs text-slate-300">पता: त्रिवेणी चौराहा, मांडलगढ़ (भीलवाड़ा)</div>
+        <div class="pt-1">
+          <a href="tel:9588818840" class="inline-flex items-center gap-1.5 bg-gold-500 text-navy-900 font-extrabold text-xs px-4 py-1.5 rounded-full">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+            संपर्क सूत्र: 9588818840
+          </a>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== QUESTION PALETTE DRAWER ==================== -->
+    <div id="palette-modal" class="hidden fixed inset-0 z-50 bg-navy-900/60 backdrop-blur-xs flex items-end justify-center">
+      <div class="w-full max-w-[480px] bg-white rounded-t-3xl p-4 pb-6 shadow-2xl animate-sheet-up max-h-[80vh] flex flex-col">
+        <div class="w-10 h-1 bg-slate-300 rounded-full mx-auto mb-3"></div>
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-base font-extrabold text-navy-900">प्रश्न पैलेट (Question Palette)</h3>
+          <button id="btn-close-palette" class="p-1.5 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Legend -->
+        <div class="flex flex-wrap items-center gap-3 text-[11px] font-semibold text-slate-600 mb-3 pb-2.5 border-b border-slate-100">
+          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded-full bg-brandOrange-500 inline-block"></span>वर्तमान</span>
+          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>उत्तर दिया</span>
+          <span class="flex items-center gap-1"><span class="w-3 h-3 rounded-full bg-slate-200 inline-block"></span>शेष</span>
+        </div>
+
+        <!-- Grid -->
+        <div id="palette-grid" class="grid grid-cols-6 gap-2 overflow-y-auto no-scrollbar py-1"></div>
+
+        <!-- Submit Button inside Palette -->
+        <button id="btn-palette-submit" class="mt-4 w-full py-3 rounded-xl bg-navy-900 text-gold-400 font-extrabold text-sm active:scale-95 transition">
+          क्विज़ सबमिट करें और परिणाम देखें
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== CUSTOM CONFIRM MODAL (No alert/confirm) ==================== -->
+    <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-navy-900/60 backdrop-blur-xs flex items-center justify-center px-4">
+      <div class="w-full max-w-[360px] bg-white rounded-2xl p-5 shadow-2xl animate-fade-up text-center">
+        <div class="w-12 h-12 rounded-full bg-orange-100 text-brandOrange-500 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+        </div>
+        <h4 id="confirm-title" class="text-base font-extrabold text-navy-900 mb-1">क्या आप निश्चित हैं?</h4>
+        <p id="confirm-message" class="text-xs text-slate-600 mb-4 leading-relaxed"></p>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button id="confirm-cancel" class="py-2.5 rounded-xl border border-slate-300 text-slate-700 font-bold text-sm active:scale-95 transition">रद्द करें</button>
+          <button id="confirm-ok" class="py-2.5 rounded-xl bg-brandOrange-500 text-white font-bold text-sm active:scale-95 transition">हाँ, आगे बढ़ें</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    /**
+     * Complete 30 BSTC / Pre D.El.Ed Rajasthan Physical Divisions PYQ (2012-2026)
+     * Prayatna Classes, Triveni
+     */
+    const ALL_QUESTIONS = [
+      // भाग 1: भौतिक विभाजन एवं उत्तर-पश्चिमी मरुस्थलीय प्रदेश (प्र. 1 से 11)
+      {
+        id: 1,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'राजस्थान के भौतिक प्रदेशों का सर्वप्रथम भौगोलिक विभाजन किसने किया था?',
+        tags: ['BSTC 2017', 'Pre D.El.Ed 2022'],
+        options: ['कर्नल जेम्स टॉड', 'प्रो. वी.सी. मिश्रा', 'डॉ. रामलोचन सिंह', 'प्रो. ए.के. सेन'],
+        correct: 'प्रो. वी.सी. मिश्रा',
+        exp: "इन्होंने 1968 में 'राजस्थान का भूगोल' पुस्तक में राज्य को 7 भौगोलिक प्रदेशों में बाँटा; सामान्यतः 4 भौतिक प्रदेश माने जाते हैं।"
+      },
+      {
+        id: 2,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'राजस्थान के कुल क्षेत्रफल का लगभग कितना प्रतिशत भाग थार के मरुस्थल के अंतर्गत आता है?',
+        tags: ['BSTC 2015', 'BSTC 2023'],
+        options: ['40%', '51%', '61.11%', '70%'],
+        correct: '61.11%',
+        exp: 'उत्तर-पश्चिमी मरुस्थलीय प्रदेश राज्य के 61.11% क्षेत्रफल पर फैला है और यहाँ लगभग 40% जनसंख्या निवास करती है।'
+      },
+      {
+        id: 3,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'पश्चिमी मरुस्थलीय प्रदेश (थार का मरुस्थल) किस प्राचीन महासागर का अवशेष माना जाता है?',
+        tags: ['BSTC 2014', 'BSTC 2021'],
+        options: ['गोंडवाना लैंड', 'अंगारा लैंड', 'टेथिस सागर', 'पैंथालासा'],
+        correct: 'टेथिस सागर',
+        exp: 'थार का मरुस्थल और पूर्वी मैदान टेथिस सागर के, जबकि अरावली व हाड़ौती पठार गोंडवाना लैंड के अवशेष हैं।'
+      },
+      {
+        id: 4,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'अर्धचंद्राकार गतिशील बालुका स्तूपों को राजस्थान के मरुस्थल में क्या कहा जाता है?',
+        tags: ['BSTC 2019', 'BSTC 2025'],
+        options: ['अनुदैर्ध्य', 'बरखान', 'पैराबोलिक', 'शब्र काफिज'],
+        correct: 'बरखान',
+        exp: 'ये शेखावाटी व चूरू क्षेत्र में सर्वाधिक बनते हैं और मरुस्थलीकरण के विस्तार में प्रमुख भूमिका निभाते हैं।'
+      },
+      {
+        id: 5,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'जैसलमेर, पोकरण और फलौदी के मध्य विस्तृत पथरीले / चट्टानी मरुस्थल को क्या कहते हैं?',
+        tags: ['BSTC 2020', 'Pre D.El.Ed 2024'],
+        options: ['इर्ग', 'हम्मादा', 'रेग', 'धोरें'],
+        correct: 'हम्मादा',
+        exp: "यह बालुका स्तूप मुक्त प्रदेश (41.5%) का हिस्सा है; रेतीले मरुस्थल को 'इर्ग' और मिश्रित मरुस्थल को 'रेग' कहते हैं।"
+      },
+      {
+        id: 6,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: "'लाठी सीरीज' (भूगर्भीय मीठे जल की पट्टी) राजस्थान के किस जिले में स्थित है?",
+        tags: ['BSTC 2016', 'BSTC 2024'],
+        options: ['बाड़मेर', 'बीकानेर', 'जैसलमेर', 'जोधपुर'],
+        correct: 'जैसलमेर',
+        exp: 'पोकरण से मोहनगढ़ तक फैली इस पट्टी में सेवण घास उगती है तथा चांदन नलकूप (थार का घड़ा) स्थित है।'
+      },
+      {
+        id: 7,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'थार मरुस्थल में बालुका स्तूपों के मध्य वर्षा जल एकत्र होने से बनी अस्थायी झीलों को क्या कहते हैं?',
+        tags: ['BSTC 2018', 'BSTC 2022'],
+        options: ['रन या टाट', 'जोहड़', 'नाड़ी', 'बावड़ी'],
+        correct: 'रन या टाट',
+        exp: "इन्हें प्लाया झीलें भी कहते हैं; जैसलमेर में पालीवाल ब्राह्मणों द्वारा विकसित जल संरक्षण पद्धति 'खड़ीन' कहलाती है।"
+      },
+      {
+        id: 8,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'पवन की दिशा के समानांतर बनने वाले बालुका स्तूप क्या कहलाते हैं?',
+        tags: ['BSTC 2021', 'BSTC 2025'],
+        options: ['अनुप्रस्थ', 'अनुदैर्ध्य (पवनानुवर्ती)', 'तारा बालुका स्तूप', 'बरखान'],
+        correct: 'अनुदैर्ध्य (पवनानुवर्ती)',
+        exp: "ये मुख्यतः जैसलमेर व जोधपुर के दक्षिण-पश्चिम में बनते हैं, जबकि पवन के समकोण पर 'अनुप्रस्थ' स्तूप बनते हैं।"
+      },
+      {
+        id: 9,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: "'गोडवाड़ प्रदेश' राजस्थान के किस भौतिक उप-प्रदेश का भाग है?",
+        tags: ['BSTC 2019', 'Pre D.El.Ed 2023'],
+        options: ['घग्घर का मैदान', 'लूनी बेसिन', 'चंबल बेसिन', 'हाड़ौती पठार'],
+        correct: 'लूनी बेसिन',
+        exp: 'अर्ध-शुष्क मरुस्थल (राजस्थान बांगर) के दक्षिणी भाग पाली, जालौर, बालोतरा व सिरोही क्षेत्र को गोडवाड़ प्रदेश कहते हैं।'
+      },
+      {
+        id: 10,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'शेखावाटी प्रदेश में वर्षा जल संग्रहण के कच्चे कुओं को स्थानीय भाषा में क्या कहा जाता है?',
+        tags: ['BSTC 2017', 'BSTC 2023'],
+        options: ['जोहड़', 'खड़ीन', 'टाँका', 'झालरा'],
+        correct: 'जोहड़',
+        exp: "शेखावाटी में कच्चे कुओं को जोहड़, पक्के कुओं को नाड़ा और चारागाह / घास के मैदानों को 'बीड़' कहा जाता है।"
+      },
+      {
+        id: 11,
+        part: 'part1',
+        partLabel: 'भाग 1: भौतिक विभाजन एवं मरुस्थल',
+        q: 'हनुमानगढ़ जिले में घग्घर नदी के पाट (प्रवाह क्षेत्र) को स्थानीय भाषा में क्या कहते हैं?',
+        tags: ['BSTC 2016', 'Pre D.El.Ed 2021'],
+        options: ['बीहड़', 'नाली', 'काँठल', 'भाकर'],
+        correct: 'नाली',
+        exp: "घग्घर का मैदान श्रीगंगानगर व हनुमानगढ़ में फैला है; यहाँ की उपजाऊ चिकनी मिट्टी को 'बग्गी' (काठी) भी कहते हैं।"
+      },
+
+      // भाग 2: मध्यवर्ती अरावली पर्वतीय प्रदेश, चोटियाँ, पठार एवं दर्रे (प्र. 12 से 22)
+      {
+        id: 12,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'अरावली पर्वतमाला की उत्पत्ति किस भूगर्भीय काल में मानी जाती है?',
+        tags: ['BSTC 2015', 'BSTC 2022'],
+        options: ['जुरासिक युग', 'प्री-कैम्ब्रियन युग', 'टर्शियरी युग', 'प्लीस्टोसीन युग'],
+        correct: 'प्री-कैम्ब्रियन युग',
+        exp: 'अरावली विश्व की प्राचीनतम वलित (अवशिष्ट) पर्वतमाला है, जो गोंडवाना लैंड का भाग है।'
+      },
+      {
+        id: 13,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'अरावली पर्वतमाला की कुल लंबाई 692 किमी है; इसमें से राजस्थान में इसकी लंबाई कितनी है?',
+        tags: ['BSTC 2018', 'BSTC 2024'],
+        options: ['450 किमी', '550 किमी', '610 किमी', '500 किमी'],
+        correct: '550 किमी',
+        exp: 'राजस्थान में अरावली का लगभग 80% भाग (सिरोही के खेड़ब्रह्मा से झुंझुनूं के खेतड़ी तक) विस्तृत है।'
+      },
+      {
+        id: 14,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: "अरावली पर्वतमाला की सर्वोच्च चोटी 'गुरुशिखर' (1,722 मी.) किस जिले में स्थित है?",
+        tags: ['BSTC 2013', 'BSTC 2024'],
+        options: ['उदयपुर', 'राजसमंद', 'सिरोही', 'अजमेर'],
+        correct: 'सिरोही',
+        exp: "माउंट आबू (सिरोही) में स्थित गुरुशिखर को कर्नल जेम्स टॉड ने 'संतों का शिखर' कहा था।"
+      },
+      {
+        id: 15,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'गुरुशिखर के बाद अरावली की दूसरी सबसे ऊँची चोटी कौन-सी है?',
+        tags: ['BSTC 2017', 'Pre D.El.Ed 2023'],
+        options: ['जरगा', 'अचलगढ़', 'सेर', 'देलवाड़ा'],
+        correct: 'सेर',
+        exp: 'सेर (1,597 मी., सिरोही) दूसरी, देलवाड़ा (1,442 मी., सिरोही) तीसरी और जरगा (1,431 मी., उदयपुर) चौथी सर्वोच्च चोटी है।'
+      },
+      {
+        id: 16,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'उत्तरी अरावली की सबसे ऊँची चोटी कौन-सी है?',
+        tags: ['BSTC 2020', 'BSTC 2025'],
+        options: ['तारागढ़', 'रघुनाथगढ़', 'खोह', 'बैराठ'],
+        correct: 'रघुनाथगढ़',
+        exp: 'सीकर जिले में स्थित रघुनाथगढ़ की ऊँचाई 1,055 मीटर है; जबकि मध्य अरावली में गोरमजी/टॉडगढ़ (934 मी.) व तारागढ़ (873 मी.) प्रमुख हैं।'
+      },
+      {
+        id: 17,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'राजस्थान का सबसे ऊँचा पठार कौन-सा है?',
+        tags: ['BSTC 2019', 'BSTC 2024'],
+        options: ['भोराट का पठार', 'मेसा का पठार', 'उड़िया का पठार', 'आबू का पठार'],
+        correct: 'उड़िया का पठार',
+        exp: 'सिरोही जिले में गुरुशिखर के ठीक नीचे स्थित यह पठार 1,360 मीटर ऊँचा है।'
+      },
+      {
+        id: 18,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: "'भोराट का पठार' किन दो स्थानों के मध्य स्थित है?",
+        tags: ['BSTC 2016', 'BSTC 2021'],
+        options: ['अचलगढ़ व देलवाड़ा', 'कुंभलगढ़ व गोगुंदा', 'भैंसरोड़गढ़ व बिजोलिया', 'जयसमंद व प्रतापगढ़'],
+        correct: 'कुंभलगढ़ व गोगुंदा',
+        exp: 'राजसमंद (कुंभलगढ़) से उदयपुर (गोगुंदा) के बीच स्थित पठार भोराट कहलाता है; जरगा इसकी सर्वोच्च चोटी है।'
+      },
+      {
+        id: 19,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'विश्व प्रसिद्ध चित्तौड़गढ़ दुर्ग किस पठार पर स्थित है?',
+        tags: ['BSTC 2015', 'Pre D.El.Ed 2022'],
+        options: ['ऊपरमाल का पठार', 'मेसा का पठार', 'मानदेशरा का पठार', 'लसाड़िया का पठार'],
+        correct: 'मेसा का पठार',
+        exp: 'चित्तौड़गढ़ में स्थित मेसा पठार की ऊँचाई लगभग 620 मीटर है।'
+      },
+      {
+        id: 20,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: 'भैंसरोड़गढ़ (चित्तौड़गढ़) से बिजोलिया (भीलवाड़ा) के मध्य स्थित पठारी भू-भाग क्या कहलाता है?',
+        tags: ['BSTC 2018', 'BSTC 2026'],
+        options: ['भोराट', 'ऊपरमाल', 'काँकनवाड़ी', 'लसाड़िया'],
+        correct: 'ऊपरमाल',
+        exp: 'ऐतिहासिक बिजोलिया किसान आंदोलन इसी ऊपरमाल पठारी क्षेत्र में हुआ था।'
+      },
+      {
+        id: 21,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: "जयसमंद झील के पूर्व में स्थित विच्छेदित एवं कटा-फटा 'लसाड़िया का पठार' वर्तमान में किस जिले में आता है?",
+        tags: ['BSTC 2023', 'BSTC 2025'],
+        options: ['उदयपुर', 'सलूंबर', 'प्रतापगढ़', 'डूंगरपुर'],
+        correct: 'सलूंबर',
+        exp: 'पुनर्गठित 41 जिलों के अनुसार जयसमंद झील और उसके पूर्व का लसाड़िया पठार अब सलूंबर जिले में स्थित है।'
+      },
+      {
+        id: 22,
+        part: 'part2',
+        partLabel: 'भाग 2: अरावली, चोटियाँ, पठार व दर्रे',
+        q: "'बर दर्रा', 'देसूरी की नाल' तथा 'सोमेश्वर की नाल' किस पर्वतमाला के प्रमुख दर्रे हैं?",
+        tags: ['BSTC 2021', 'Pre D.El.Ed 2024'],
+        options: ['विंध्याचल', 'अरावली', 'मुकुंदरा पहाड़ियाँ', 'सतपुड़ा'],
+        correct: 'अरावली',
+        exp: 'बर दर्रा अब अद्यतन ब्यावर जिले में स्थित है, जबकि देसूरी की नाल पाली को राजसमंद/उदयपुर से जोड़ती है।'
+      },
+
+      // भाग 3: पूर्वी मैदानी प्रदेश एवं दक्षिणी-पूर्वी हाड़ौती का पठार (प्र. 23 से 30)
+      {
+        id: 23,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: 'राजस्थान के किस भौतिक प्रदेश में सर्वाधिक जनसंख्या घनत्व पाया जाता है?',
+        tags: ['BSTC 2017', 'BSTC 2023'],
+        options: ['पश्चिमी मरुस्थल', 'अरावली प्रदेश', 'पूर्वी मैदानी प्रदेश', 'हाड़ौती का पठार'],
+        correct: 'पूर्वी मैदानी प्रदेश',
+        exp: 'उपजाऊ जलोढ़ मिट्टी के कारण यहाँ राज्य के 23% क्षेत्रफल पर लगभग 39% जनसंख्या निवास करती है।'
+      },
+      {
+        id: 24,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: "'छप्पन का मैदान' राजस्थान के किन जिलों के मध्य स्थित है?",
+        tags: ['BSTC 2016', 'Pre D.El.Ed 2022'],
+        options: ['कोटा व बाराँ', 'बांसवाड़ा व प्रतापगढ़', 'उदयपुर व डूंगरपुर', 'जालौर व बाड़मेर'],
+        correct: 'बांसवाड़ा व प्रतापगढ़',
+        exp: 'माही नदी द्वारा निर्मित 56 गाँवों / नालों का यह उपजाऊ मैदान माही बेसिन का प्रमुख भाग है।'
+      },
+      {
+        id: 25,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: 'बनास बेसिन में देवगढ़ (राजसमंद) के निकट स्थित निर्जन व पहाड़ी मैदानी भाग क्या कहलाता है?',
+        tags: ['BSTC 2020', 'BSTC 2024'],
+        options: ['छप्पन का मैदान', 'पीडमांट का मैदान', 'रोही का मैदान', 'मालपुरा-करौली मैदान'],
+        correct: 'पीडमांट का मैदान',
+        exp: 'बनास बेसिन के दक्षिणी भाग को मेवाड़ का मैदान तथा देवगढ़ के टीलेनुमा क्षेत्र को पीडमांट का मैदान कहते हैं।'
+      },
+      {
+        id: 26,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: 'चंबल नदी द्वारा अवनालिका अपरदन से निर्मित उबड़-खाबड़ स्थलाकृति को क्या कहा जाता है?',
+        tags: ['BSTC 2015', 'BSTC 2022'],
+        options: ['भाकर', 'बीहड़ / उत्खात भूमि', 'मगरा', 'रन'],
+        correct: 'बीहड़ / उत्खात भूमि',
+        exp: "सवाई माधोपुर, करौली व धौलपुर जिलों में चंबल बेसिन की यह स्थलाकृति 'डांग क्षेत्र' भी कहलाती है।"
+      },
+      {
+        id: 27,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: 'दक्षिणी-पूर्वी पठारी प्रदेश (हाड़ौती का पठार) किस प्राचीन भूखंड का अवशेष है?',
+        tags: ['BSTC 2018', 'BSTC 2025'],
+        options: ['टेथिस सागर', 'गोंडवाना लैंड', 'अंगारा लैंड', 'यूरेशियन प्लेट'],
+        correct: 'गोंडवाना लैंड',
+        exp: 'यह राज्य के 6.89% क्षेत्र पर फैला है; ज्वालामुखी के बेसाल्ट लावा से निर्मित होने से यहाँ काली मृदा मिलती है।'
+      },
+      {
+        id: 28,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: "'मुकुंदरा की पहाड़ियाँ' राजस्थान के किस भौतिक प्रदेश में स्थित हैं?",
+        tags: ['BSTC 2019', 'BSTC 2023'],
+        options: ['शेखावाटी प्रदेश', 'दक्षिणी अरावली', 'हाड़ौती का पठार', 'माही बेसिन'],
+        correct: 'हाड़ौती का पठार',
+        exp: 'कोटा व झालावाड़ में अर्धचंद्राकार रूप में विस्तृत इन पहाड़ियों की सर्वोच्च चोटी चाँदबाड़ी (517 मी.) है।'
+      },
+      {
+        id: 29,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: "'घोड़े की नाल' के आकार की पहाड़ियाँ राजस्थान के किस जिले में स्थित हैं?",
+        tags: ['BSTC 2021', 'BSTC 2026'],
+        options: ['बूंदी', 'बाराँ', 'कोटा', 'झालावाड़'],
+        correct: 'बाराँ',
+        exp: 'बाराँ जिले के रामगढ़ (शाहाबाद उच्च भूमि क्षेत्र) में घोड़े की नाल जैसी पहाड़ियाँ स्थित हैं।'
+      },
+      {
+        id: 30,
+        part: 'part3',
+        partLabel: 'भाग 3: पूर्वी मैदान एवं हाड़ौती का पठार',
+        q: "'महान सीमा भ्रंश' (Great Boundary Fault) राजस्थान के किस भाग में स्थित है?",
+        tags: ['BSTC 2022', 'Pre D.El.Ed 2024'],
+        options: ['उत्तर-पश्चिम', 'दक्षिण-पूर्व', 'उत्तर-पूर्व', 'दक्षिण-पश्चिम'],
+        correct: 'दक्षिण-पूर्व',
+        exp: 'यह बूंदी व सवाई माधोपुर के सहारे अरावली पर्वतमाला और विंध्यन कगार भूमि को अलग करता है।'
+      }
+    ];
+
+    const OPTION_LABELS = ['(अ)', '(ब)', '(स)', '(द)'];
+
+    // ==================== STATE ====================
+    let state = {
+      studentName: '',
+      section: 'all',
+      mode: 'practice', // 'practice' | 'exam'
+      shuffleOptions: true,
+      muted: false,
+      questions: [],
+      currentIndex: 0,
+      answers: {}, // { questionId: selectedOptionText }
+      timerInterval: null,
+      secondsElapsed: 0,
+      secondsRemaining: 0,
+      reviewFilter: 'all', // 'all' | 'wrong'
+    };
+
+    // ==================== WEB AUDIO API CHIMES ====================
+    let audioCtx = null;
+    function playTone(isCorrect) {
+      if (state.muted) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (isCorrect) {
+          // Pleasant rising chime
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.setValueAtTime(659.25, now + 0.09); // E5
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+          osc.start(now);
+          osc.stop(now + 0.32);
+        } else {
+          // Soft low buzz
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.linearRampToValueAtTime(160, now + 0.22);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now);
+          osc.stop(now + 0.24);
+        }
+      } catch (e) {
+        // Ignore audio errors if blocked by browser
+      }
+    }
+
+    // ==================== HELPERS ====================
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function formatTime(totalSeconds) {
+      const mins = Math.floor(totalSeconds / 60);
+      const secs = totalSeconds % 60;
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function showScreen(screenId) {
+      ['screen-welcome', 'screen-quiz', 'screen-result'].forEach((id) => {
+        document.getElementById(id).classList.add('hidden');
+      });
+      document.getElementById(screenId).classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Custom Confirm Modal Helper
+    let confirmCallback = null;
+    function openConfirmModal(title, message, onConfirm) {
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-message').textContent = message;
+      confirmCallback = onConfirm;
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+    function closeConfirmModal() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+      confirmCallback = null;
+    }
+
+    // ==================== WELCOME SCREEN LOGIC ====================
+    function updateRadioCardStyles() {
+      document.querySelectorAll('#section-options label').forEach((lbl) => {
+        const input = lbl.querySelector('input');
+        if (input.checked) {
+          lbl.classList.add('border-2', 'border-brandOrange-500', 'bg-orange-50/60');
+          lbl.classList.remove('border', 'border-slate-200');
+        } else {
+          lbl.classList.remove('border-2', 'border-brandOrange-500', 'bg-orange-50/60');
+          lbl.classList.add('border', 'border-slate-200');
+        }
+      });
+
+      document.querySelectorAll('#mode-options label').forEach((lbl) => {
+        const input = lbl.querySelector('input');
+        if (input.checked) {
+          lbl.classList.add('border-2', 'border-brandOrange-500', 'bg-orange-50/60');
+          lbl.classList.remove('border', 'border-slate-200');
+        } else {
+          lbl.classList.remove('border-2', 'border-brandOrange-500', 'bg-orange-50/60');
+          lbl.classList.add('border', 'border-slate-200');
+        }
+      });
+    }
+
+    document.querySelectorAll('input[name="quiz-section"], input[name="quiz-mode"]').forEach((el) => {
+      el.addEventListener('change', updateRadioCardStyles);
+    });
+
+    // ==================== START QUIZ ====================
+    function startQuiz() {
+      state.studentName = document.getElementById('student-name').value.trim();
+      state.section = document.querySelector('input[name="quiz-section"]:checked').value;
+      state.mode = document.querySelector('input[name="quiz-mode"]:checked').value;
+      state.shuffleOptions = document.getElementById('shuffle-toggle').checked;
+
+      // Filter questions by section
+      let filtered = ALL_QUESTIONS;
+      if (state.section !== 'all') {
+        filtered = ALL_QUESTIONS.filter((q) => q.part === state.section);
+      }
+
+      // Prepare question objects with shuffled or original options
+      state.questions = filtered.map((q) => ({
+        ...q,
+        displayOptions: state.shuffleOptions ? shuffleArray(q.options) : [...q.options],
+      }));
+
+      state.currentIndex = 0;
+      state.answers = {};
+      state.secondsElapsed = 0;
+      state.secondsRemaining = state.questions.length * 60; // 1 min per question in Exam Mode
+
+      // Update Mode Badge
+      document.getElementById('quiz-mode-badge').textContent =
+        state.mode === 'practice' ? 'अभ्यास मोड (Practice)' : 'परीक्षा मोड (Exam)';
+
+      startTimer();
+      renderQuestion();
+      showScreen('screen-quiz');
+    }
+
+    // ==================== TIMER ====================
+    function startTimer() {
+      clearInterval(state.timerInterval);
+      const timerEl = document.getElementById('timer-display');
+      const timerPill = document.getElementById('timer-pill');
+      timerPill.classList.remove('bg-rose-600', 'text-white');
+
+      if (state.mode === 'exam') {
+        timerEl.textContent = formatTime(state.secondsRemaining);
+      } else {
+        timerEl.textContent = formatTime(0);
+      }
+
+      state.timerInterval = setInterval(() => {
+        state.secondsElapsed++;
+        if (state.mode === 'exam') {
+          state.secondsRemaining--;
+          timerEl.textContent = formatTime(Math.max(0, state.secondsRemaining));
+          if (state.secondsRemaining <= 60) {
+            timerPill.classList.add('bg-rose-600', 'text-white');
+          }
+          if (state.secondsRemaining <= 0) {
+            clearInterval(state.timerInterval);
+            finishQuiz();
+          }
+        } else {
+          timerEl.textContent = formatTime(state.secondsElapsed);
+        }
+      }, 1000);
+    }
+
+    // ==================== RENDER QUESTION ====================
+    function renderQuestion() {
+      const q = state.questions[state.currentIndex];
+      const total = state.questions.length;
+      const userAnswer = state.answers[q.id];
+
+      // Header progress
+      document.getElementById('q-counter').textContent = `${state.currentIndex + 1} / ${total}`;
+      const progressPercent = ((state.currentIndex + 1) / total) * 100;
+      document.getElementById('quiz-progress-bar').style.width = `${progressPercent}%`;
+
+      // Part & Tags
+      document.getElementById('q-part-badge').textContent = q.partLabel;
+      const tagsContainer = document.getElementById('q-exam-tags');
+      tagsContainer.innerHTML = q.tags
+        .map(
+          (tag) =>
+            `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-orange-100 text-brandOrange-600 border border-brandOrange-500/20">${tag}</span>`
+        )
+        .join('');
+
+      // Question text
+      document.getElementById('q-number-label').textContent = `प्रश्न ${state.currentIndex + 1} (PYQ #${q.id})`;
+      document.getElementById('q-text').textContent = q.q;
+
+      // Options
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+
+      const isLocked = state.mode === 'practice' && userAnswer !== undefined;
+
+      q.displayOptions.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.disabled = isLocked;
+
+        let baseClasses =
+          'w-full text-left p-3.5 rounded-2xl border-2 transition flex items-center gap-3 active:scale-[0.99] ';
+        let badgeClasses =
+          'w-8 h-8 rounded-xl flex items-center justify-center text-xs font-extrabold shrink-0 ';
+        let statusIcon = '';
+
+        if (state.mode === 'practice' && userAnswer !== undefined) {
+          if (optText === q.correct) {
+            baseClasses += 'bg-emerald-50 border-emerald-500 text-emerald-950 shadow-sm';
+            badgeClasses += 'bg-emerald-500 text-white';
+            statusIcon =
+              '<svg class="w-5 h-5 text-emerald-600 shrink-0 ml-auto" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>';
+          } else if (optText === userAnswer) {
+            baseClasses += 'bg-rose-50 border-rose-500 text-rose-950';
+            badgeClasses += 'bg-rose-500 text-white';
+            statusIcon =
+              '<svg class="w-5 h-5 text-rose-600 shrink-0 ml-auto" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>';
+          } else {
+            baseClasses += 'bg-white border-slate-200 text-slate-500 opacity-75';
+            badgeClasses += 'bg-slate-100 text-slate-500';
+          }
+        } else if (state.mode === 'exam' && userAnswer === optText) {
+          baseClasses += 'bg-orange-50 border-brandOrange-500 text-navy-900 shadow-sm';
+          badgeClasses += 'bg-brandOrange-500 text-white';
+        } else {
+          baseClasses += 'bg-white border-slate-200 hover:border-navy-700/40 text-navy-900 shadow-xs';
+          badgeClasses += 'bg-softBg text-navy-800 border border-slate-200';
+        }
+
+        btn.className = baseClasses;
+        btn.innerHTML = `
+          <span class="${badgeClasses}">${OPTION_LABELS[idx]}</span>
+          <span class="text-[15px] font-semibold leading-snug">${optText}</span>
+          ${statusIcon}
+        `;
+
+        btn.addEventListener('click', () => handleSelectOption(optText));
+        optionsContainer.appendChild(btn);
+      });
+
+      // Explanation box
+      const expBox = document.getElementById('explanation-box');
+      if (state.mode === 'practice' && userAnswer !== undefined) {
+        document.getElementById('explanation-text').textContent = q.exp;
+        expBox.classList.remove('hidden');
+      } else {
+        expBox.classList.add('hidden');
+      }
+
+      // Navigation buttons
+      document.getElementById('btn-prev').disabled = state.currentIndex === 0;
+      const nextBtn = document.getElementById('btn-next');
+      const nextText = document.getElementById('btn-next-text');
+      const nextIcon = document.getElementById('btn-next-icon');
+
+      if (state.currentIndex === total - 1) {
+        nextText.textContent = 'परिणाम देखें';
+        nextBtn.classList.remove('bg-navy-900');
+        nextBtn.classList.add('bg-brandOrange-500');
+        nextIcon.classList.add('hidden');
+      } else {
+        nextText.textContent = 'अगला';
+        nextBtn.classList.add('bg-navy-900');
+        nextBtn.classList.remove('bg-brandOrange-500');
+        nextIcon.classList.remove('hidden');
+      }
+    }
+
+    function handleSelectOption(selectedText) {
+      const q = state.questions[state.currentIndex];
+      if (state.mode === 'practice' && state.answers[q.id] !== undefined) return;
+
+      state.answers[q.id] = selectedText;
+
+      if (state.mode === 'practice') {
+        playTone(selectedText === q.correct);
+      }
+
+      renderQuestion();
+    }
+
+    // ==================== PALETTE ====================
+    function openPalette() {
+      const grid = document.getElementById('palette-grid');
+      grid.innerHTML = '';
+
+      state.questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        const ans = state.answers[q.id];
+        let cls = 'h-10 rounded-xl font-bold text-xs flex items-center justify-center transition active:scale-95 ';
+
+        if (idx === state.currentIndex) {
+          cls += 'bg-brandOrange-500 text-white ring-2 ring-brandOrange-500/40';
+        } else if (ans !== undefined) {
+          if (state.mode === 'practice') {
+            cls += ans === q.correct ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
+          } else {
+            cls += 'bg-emerald-500 text-white';
+          }
+        } else {
+          cls += 'bg-slate-100 text-navy-800 border border-slate-200';
+        }
+
+        btn.className = cls;
+        btn.textContent = idx + 1;
+        btn.addEventListener('click', () => {
+          state.currentIndex = idx;
+          renderQuestion();
+          closePalette();
+        });
+        grid.appendChild(btn);
+      });
+
+      document.getElementById('palette-modal').classList.remove('hidden');
+    }
+
+    function closePalette() {
+      document.getElementById('palette-modal').classList.add('hidden');
+    }
+
+    // ==================== FINISH & RESULTS ====================
+    function promptSubmitQuiz() {
+      const total = state.questions.length;
+      const answeredCount = Object.keys(state.answers).length;
+      const unanswered = total - answeredCount;
+      const msg =
+        unanswered > 0
+          ? `आपने ${total} में से ${answeredCount} प्रश्नों के उत्तर दिए हैं (${unanswered} शेष हैं)। क्या आप क्विज़ सबमिट करना चाहते हैं?`
+          : `आपने सभी ${total} प्रश्नों के उत्तर दे दिए हैं। परिणाम देखने के लिए सबमिट करें।`;
+
+      openConfirmModal('क्विज़ सबमिट करें?', msg, () => {
+        closePalette();
+        finishQuiz();
+      });
+    }
+
+    function finishQuiz() {
+      clearInterval(state.timerInterval);
+
+      const total = state.questions.length;
+      let correct = 0;
+      let wrong = 0;
+      let skipped = 0;
+
+      state.questions.forEach((q) => {
+        const ans = state.answers[q.id];
+        if (ans === undefined) skipped++;
+        else if (ans === q.correct) correct++;
+        else wrong++;
+      });
+
+      const percentage = Math.round((correct / total) * 100);
+
+      // Populate Result Card
+      document.getElementById('res-student-name').textContent = state.studentName || 'प्रिय विद्यार्थी';
+      document.getElementById('res-percentage').textContent = `${percentage}%`;
+      document.getElementById('res-score-fraction').textContent = `${correct} / ${total}`;
+      document.getElementById('stat-correct').textContent = correct;
+      document.getElementById('stat-wrong').textContent = wrong;
+      document.getElementById('stat-skipped').textContent = skipped;
+      document.getElementById('stat-time').textContent = formatTime(state.secondsElapsed);
+
+      // Encouraging Hindi Feedback
+      let feedback = 'निरंतर अभ्यास से सफलता अवश्य मिलेगी! पुनः प्रयास करें।';
+      if (percentage >= 90) feedback = 'उत्कृष्ट प्रदर्शन! आपकी BSTC तैयारी शानदार है। 🏆';
+      else if (percentage >= 75) feedback = 'बहुत बढ़िया! थोड़ी और मेहनत से टॉप रैंक पक्की है। 🌟';
+      else if (percentage >= 50) feedback = 'अच्छा प्रयास! गलत प्रश्नों की व्याख्या अवश्य पढ़ें। 👍';
+      document.getElementById('res-feedback').textContent = feedback;
+
+      // Animate Ring
+      const circle = document.getElementById('score-ring-circle');
+      const circumference = 2 * Math.PI * 50; // 314.16
+      circle.style.strokeDashoffset = circumference;
+      setTimeout(() => {
+        const offset = circumference - (percentage / 100) * circumference;
+        circle.style.strokeDashoffset = offset;
+      }, 100);
+
+      // WhatsApp Share Handler
+      document.getElementById('btn-whatsapp-share').onclick = () => {
+        const nameLine = state.studentName ? `👤 *विद्यार्थी:* ${state.studentName}\n` : '';
+        const text =
+          `🏆 *प्रयत्न क्लासेज, त्रिवेणी* 🏆\n` +
+          `_प्रयत्नेन परिवर्तनम्। | प्रयत्न हमारा, सफलता आपकी_\n\n` +
+          `📚 *विषय:* BSTC / Pre D.El.Ed - राजस्थान के भौतिक प्रदेश (PYQ)\n` +
+          nameLine +
+          `🎯 *स्कोर:* ${correct} / ${total} (${percentage}%)\n` +
+          `✅ सही: ${correct} | ❌ गलत: ${wrong} | ⏭️ छोड़े: ${skipped}\n` +
+          `⏱️ समय: ${formatTime(state.secondsElapsed)}\n\n` +
+          `📍 त्रिवेणी चौराहा, मांडलगढ़ (भीलवाड़ा)\n` +
+          `📞 संपर्क: 9588818840`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+      };
+
+      // Render Review
+      state.reviewFilter = 'all';
+      updateReviewFilterUI();
+      renderReviewList();
+      showScreen('screen-result');
+    }
+
+    function updateReviewFilterUI() {
+      const btnAll = document.getElementById('filter-all');
+      const btnWrong = document.getElementById('filter-wrong');
+      if (state.reviewFilter === 'all') {
+        btnAll.className = 'px-3 py-1 rounded-lg bg-navy-900 text-white transition';
+        btnWrong.className = 'px-3 py-1 rounded-lg text-navy-800 transition';
+      } else {
+        btnWrong.className = 'px-3 py-1 rounded-lg bg-navy-900 text-white transition';
+        btnAll.className = 'px-3 py-1 rounded-lg text-navy-800 transition';
+      }
+    }
+
+    function renderReviewList() {
+      const container = document.getElementById('review-list');
+      container.innerHTML = '';
+
+      const items = state.questions.filter((q) => {
+        if (state.reviewFilter === 'wrong') {
+          const ans = state.answers[q.id];
+          return ans !== undefined && ans !== q.correct;
+        }
+        return true;
+      });
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-6 text-center border border-slate-200">
+            <p class="text-sm font-bold text-emerald-600">शाबाश! आपका कोई भी उत्तर गलत नहीं हुआ है। 🎉</p>
+          </div>
+        `;
+        return;
+      }
+
+      items.forEach((q) => {
+        const ans = state.answers[q.id];
+        const isCorrect = ans === q.correct;
+        const isSkipped = ans === undefined;
+
+        const statusBadge = isSkipped
+          ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">छोड़ा गया</span>'
+          : isCorrect
+          ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">सही उत्तर ✓</span>'
+          : '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800">गलत उत्तर ✗</span>';
+
+        const card = document.createElement('div');
+        card.className = 'bg-white rounded-2xl p-4 shadow-xs border border-slate-200/90 space-y-2';
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-brandOrange-500">प्रश्न #${q.id}</span>
+            <div class="flex items-center gap-1.5 flex-wrap justify-end">
+              ${q.tags.map((t) => `<span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">${t}</span>`).join('')}
+              ${statusBadge}
+            </div>
+          </div>
+          <p class="text-sm font-bold text-navy-900 leading-snug">${q.q}</p>
+          <div class="text-xs space-y-1 pt-1">
+            ${
+              !isSkipped && !isCorrect
+                ? `<div class="p-2 rounded-xl bg-rose-50 text-rose-800 font-semibold">आपका उत्तर: ${ans}</div>`
+                : ''
+            }
+            <div class="p-2 rounded-xl bg-emerald-50 text-emerald-900 font-bold">सही उत्तर: ${q.correct}</div>
+          </div>
+          <div class="text-xs text-navy-800 bg-amber-50/80 border border-gold-500/40 rounded-xl p-2.5 leading-relaxed">
+            <span class="font-bold text-navy-900">व्याख्या:</span> ${q.exp}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // ==================== EVENT LISTENERS ====================
+    document.getElementById('btn-start-quiz').addEventListener('click', startQuiz);
+
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        renderQuestion();
+      }
+    });
+
+    document.getElementById('btn-next').addEventListener('click', () => {
+      if (state.currentIndex < state.questions.length - 1) {
+        state.currentIndex++;
+        renderQuestion();
+      } else {
+        promptSubmitQuiz();
+      }
+    });
+
+    document.getElementById('btn-open-palette').addEventListener('click', openPalette);
+    document.getElementById('btn-close-palette').addEventListener('click', closePalette);
+    document.getElementById('btn-palette-submit').addEventListener('click', promptSubmitQuiz);
+
+    // Close palette on backdrop click
+    document.getElementById('palette-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'palette-modal') closePalette();
+    });
+
+    // Mute Toggle
+    document.getElementById('btn-mute-toggle').addEventListener('click', () => {
+      state.muted = !state.muted;
+      document.getElementById('icon-sound-on').classList.toggle('hidden', state.muted);
+      document.getElementById('icon-sound-off').classList.toggle('hidden', !state.muted);
+    });
+
+    // Exit Quiz
+    document.getElementById('btn-exit-quiz').addEventListener('click', () => {
+      openConfirmModal(
+        'क्विज़ छोड़ें?',
+        'क्या आप होम स्क्रीन पर वापस जाना चाहते हैं? आपकी वर्तमान प्रगति हट जाएगी।',
+        () => {
+          clearInterval(state.timerInterval);
+          showScreen('screen-welcome');
+        }
+      );
+    });
+
+    // Confirm Modal Buttons
+    document.getElementById('confirm-cancel').addEventListener('click', closeConfirmModal);
+    document.getElementById('confirm-ok').addEventListener('click', () => {
+      const cb = confirmCallback;
+      closeConfirmModal();
+      if (cb) cb();
+    });
+
+    // Result Screen Controls
+    document.getElementById('filter-all').addEventListener('click', () => {
+      state.reviewFilter = 'all';
+      updateReviewFilterUI();
+      renderReviewList();
+    });
+
+    document.getElementById('filter-wrong').addEventListener('click', () => {
+      state.reviewFilter = 'wrong';
+      updateReviewFilterUI();
+      renderReviewList();
+    });
+
+    document.getElementById('btn-restart').addEventListener('click', startQuiz);
+    document.getElementById('btn-go-home').addEventListener('click', () => showScreen('screen-welcome'));
+  </script>
+</body>
+</html>
